@@ -1,0 +1,31 @@
+{
+  "slug": "shopee-shopee-marginguard-payout-reconciler",
+  "name": "Shopee MarginGuard & Payout Reconciler BR",
+  "platform": "shopee",
+  "niche": "Shopee Open Platform • Brazilian Seller Margin & Commission Reconciliation",
+  "pitch_summary": "Recupera até 4,2% de margem líquida oculta auditando taxas compostas da Shopee (14% comissão + 6% Frete Grátis + taxa fixa por item), quebras de estoque em SKUs de kit e divergências de repasse financeiro via Shopee Open API v2.",
+  "price_display": "R$ 199,90/mês",
+  "actions": [
+    "sync_shopee_payout_reconciliation",
+    "calculate_sku_kit_margin_and_ads_breakeven",
+    "audit_commission_and_fixed_fee_discrepancies"
+  ],
+  "sample_payload": {
+    "partner_id": 2004891,
+    "shop_id": 98214302,
+    "frete_gratis_enabled": true,
+    "standard_commission_pct": 14.0,
+    "frete_gratis_commission_pct": 6.0,
+    "fixed_fee_per_item_brl": 4.0,
+    "target_roas_breakeven": 2.85,
+    "kit_sku_id": "KIT-SHP-8892-PRO",
+    "auto_reconcile_payouts": true
+  },
+  "scopes": [
+    "seller.finance",
+    "seller.order",
+    "seller.product",
+    "seller.ads"
+  ],
+  "payment_url": "https://buy.stripe.com/28E3cx9kd4pY3tWcEr9N228"
+}
